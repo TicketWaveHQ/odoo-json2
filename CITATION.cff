@@ -8,7 +8,7 @@ license: MIT
 authors:
   - name: "TicketWave HQ Ltd"
 repository-code: "https://github.com/TicketWaveHQ/odoo-json2"
-url: "https://ticketwavehq.com"
+url: "https://dacros.com/about"
 abstract: >-
   Small, dependency-free clients for Odoo's External JSON-2 API (Odoo 19 and
   later) in TypeScript and Python, with typed errors, timeouts, a preflight
