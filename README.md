@@ -416,4 +416,4 @@ is in [docs/security.md](docs/security.md). MIT licence; see [LICENSE](LICENSE).
 Odoo is a trademark of Odoo S.A. This project is independent and is not
 affiliated with or endorsed by Odoo S.A.
 
-Maintained by [TicketWave HQ](https://ticketwavehq.com), a UK company (Companies House 17143167).
+Maintained by [TicketWave HQ](https://dacros.com/about), a UK company (Companies House 17143167).
