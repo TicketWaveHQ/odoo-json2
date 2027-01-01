@@ -1,5 +1,8 @@
 # odoo-json2
 
+[![CI](https://github.com/TicketWaveHQ/odoo-json2/actions/workflows/ci.yml/badge.svg)](https://github.com/TicketWaveHQ/odoo-json2/actions/workflows/ci.yml)
+[![Licence: MIT](https://img.shields.io/badge/Licence-MIT-blue.svg)](LICENSE)
+
 Small, dependency-free clients for **Odoo's External JSON-2 API**, in
 TypeScript and in Python, with a preflight script that proves a URL, database
 and API key work before you rely on them.
@@ -416,4 +419,4 @@ is in [docs/security.md](docs/security.md). MIT licence; see [LICENSE](LICENSE).
 Odoo is a trademark of Odoo S.A. This project is independent and is not
 affiliated with or endorsed by Odoo S.A.
 
-Maintained by [TicketWave HQ](https://dacros.com/about), a UK company (Companies House 17143167).
+Made and maintained by [Jordan Gilbert](https://ticketwavehq.com/jordan) ([@eu-jordangilbert](https://github.com/eu-jordangilbert)) at [TicketWave HQ](https://ticketwavehq.com/about), a UK company (Companies House 17143167).
